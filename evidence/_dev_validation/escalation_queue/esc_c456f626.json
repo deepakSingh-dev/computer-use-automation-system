@@ -1,0 +1,15 @@
+{
+  "request_id": "esc_c456f626",
+  "run_id": "replay_1786970340_7d6a34",
+  "capability": "open_subaccount",
+  "step_id": "s7",
+  "reason": "restricted_requires_supervisor: Member record is flagged RESTRICTED; supervisor override is required before this capability can proceed.",
+  "screenshot_path": "/home/claude/repo/evidence/replay/replay_1786970340_7d6a34/screenshots/1786970346301_escalation_s7.png",
+  "page_text_snippet": "<!DOCTYPE html><html><head>\n<title>Meridian Core -- Servicing Console</title>\n<style>\n  body { font-family: Tahoma, Arial, sans-serif; font-size: 13px; background: #d9d9d9; margin: 0; }\n  table.chrome { width: 100%; border-collapse: collapse; }\n  td.header { background: #003366; color: white; padding: 6px 10px; font-size: 15px; font-weight: bold; }\n  td.subheader { background: #a9c3dd; padding: 3p",
+  "cdp_endpoint": "http://127.0.0.1:51103",
+  "status": "RESOLVED",
+  "created_at": 1786970346.4389071,
+  "control_state": "AGENT",
+  "resolution_notes": "Supervisor acted on the live session: clicked the override/approval control. Page after action: http://127.0.0.1:5055/members/99999/new-subaccount",
+  "resolved_at": 1786970367.2916481
+}

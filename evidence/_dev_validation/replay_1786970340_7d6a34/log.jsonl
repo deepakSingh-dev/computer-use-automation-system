@@ -1,0 +1,16 @@
+{"ts": 1786970340.842273, "event": "run_start", "artifact_id": "cap_devsmoke0001", "artifact_name": "open_subaccount", "params": {"member_id": "99999", "account_type": "Savings", "deposit_amount": "100.00"}}
+{"ts": 1786970341.6312575, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1786970341.7645924, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1786970341.8103712, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1786970341.8991704, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1786970341.9956565, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1786970342.1179671, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1786970342.2698445, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1786970346.2745004, "event": "locator_failed", "step_id": "s7", "detail": "no locator candidate resolved for step s7"}
+{"ts": 1786970346.4392135, "event": "escalation_raised", "request_id": "esc_c456f626", "step_id": "s7", "reason": "restricted_requires_supervisor"}
+{"ts": 1786970367.496725, "event": "escalation_resolved", "request_id": "esc_c456f626", "notes": "Supervisor acted on the live session: clicked the override/approval control. Page after action: http://127.0.0.1:5055/members/99###/new-subaccount"}
+{"ts": 1786970367.587059, "event": "step_ok", "step_id": "s7", "action": "select"}
+{"ts": 1786970367.650113, "event": "step_ok", "step_id": "s8", "action": "type"}
+{"ts": 1786970367.7487535, "event": "step_ok", "step_id": "s9", "action": "click"}
+{"ts": 1786970367.902551, "event": "step_ok", "step_id": "s10", "action": "click"}
+{"ts": 1786970368.003292, "event": "extract", "step_id": "s11", "output_name": "confirmation_number"}

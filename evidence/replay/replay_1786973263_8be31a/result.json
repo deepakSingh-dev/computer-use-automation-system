@@ -1,0 +1,47 @@
+{
+  "status": "BUSINESS_OUTCOME",
+  "artifact_id": "cap_e73511345f3e",
+  "artifact_version": "1.0.0",
+  "run_id": "replay_1786973263_8be31a",
+  "outputs": {},
+  "business_outcome": {
+    "name": "member_not_found",
+    "message": "No member record exists for the supplied member ID."
+  },
+  "failure": null,
+  "escalation": null,
+  "step_trace_summary": [
+    {
+      "step_id": "s0",
+      "action": "navigate",
+      "status": "ok"
+    },
+    {
+      "step_id": "s1",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s2",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s3",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s4",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s5",
+      "action": "click",
+      "status": "ok"
+    }
+  ],
+  "evidence_dir": "/Users/dev/Documents/Projects/computer-use-automation-system/evidence/replay/replay_1786973263_8be31a",
+  "duration_ms": 12957
+}

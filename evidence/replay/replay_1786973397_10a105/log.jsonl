@@ -1,0 +1,15 @@
+{"ts": 1786973397.4102201, "event": "run_start", "artifact_id": "cap_e73511345f3e", "artifact_name": "open_subaccount", "params": {"member_id": "99###", "account_type": "Savings", "deposit_amount": "150.00"}}
+{"ts": 1786973398.214169, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1786973398.298281, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1786973398.339884, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1786973398.405302, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1786973398.4275231, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1786973398.486793, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1786973398.538854, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1786973410.591538, "event": "step_execution_error", "step_id": "s7", "error_type": "Error", "detail": "Locator.fill: Error: Input of type \"submit\" cannot be filled\nCall log:\n  - waiting for locator(\"input\").first.first\n    - locator resolved to <input type=\"submit\" data-agent-ref=\"__replay_target__\" value=\"Request Supervisor Override\"/>\n    - fill(\"\")\n  - attempting fill action\n    - waiting for element to be visible, enabled and editable\n"}
+{"ts": 1786973410.658429, "event": "escalation_raised", "request_id": "esc_c3170bf8", "step_id": "s7", "reason": "restricted_requires_supervisor"}
+{"ts": 1786973429.7551308, "event": "escalation_resolved", "request_id": "esc_c3170bf8", "notes": "Supervisor acted on the live session: clicked the override/approval control. Page after action: http://127.0.0.1:5055/members/99###/new-subaccount"}
+{"ts": 1786973429.783775, "event": "step_ok", "step_id": "s7", "action": "type"}
+{"ts": 1786973429.835724, "event": "step_ok", "step_id": "s8", "action": "click"}
+{"ts": 1786973429.902119, "event": "step_ok", "step_id": "s9", "action": "click"}
+{"ts": 1786973429.923841, "event": "extract", "step_id": "s10", "output_name": "confirmation_number"}

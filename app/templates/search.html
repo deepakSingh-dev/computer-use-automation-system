@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Member Lookup</h2>
+{% if not_found_id %}
+<div class="error-banner">No member record found for ID "{{ not_found_id }}". Verify the member ID and try again.</div>
+{% endif %}
+<form method="post" action="{{ url_for('search_post') }}">
+<table class="form-table">
+  <tr><td><label for="f-member-id">Member ID</label></td><td><input type="text" name="member_id" id="f-member-id"></td></tr>
+  <tr><td colspan="2"><input type="submit" value="Submit"></td></tr>
+</table>
+</form>
+{% endblock %}

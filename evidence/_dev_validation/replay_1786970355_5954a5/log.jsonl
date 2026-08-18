@@ -1,0 +1,10 @@
+{"ts": 1786970355.848555, "event": "run_start", "artifact_id": "cap_devsmoke0001", "artifact_name": "open_subaccount", "params": {"member_id": "99999", "account_type": "Savings", "deposit_amount": "100.00"}}
+{"ts": 1786970359.289598, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1786970359.703194, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1786970359.7519634, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1786970359.9585035, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1786970360.2113779, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1786970360.3328574, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1786970360.5618854, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1786970364.5661511, "event": "locator_failed", "step_id": "s7", "detail": "no locator candidate resolved for step s7"}
+{"ts": 1786970364.7692952, "event": "escalation_raised", "request_id": "esc_973fe49e", "step_id": "s7", "reason": "restricted_requires_supervisor"}

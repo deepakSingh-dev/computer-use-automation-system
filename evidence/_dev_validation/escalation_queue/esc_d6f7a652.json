@@ -1,0 +1,15 @@
+{
+  "request_id": "esc_d6f7a652",
+  "run_id": "replay_1786971640_9ce6c4",
+  "capability": "open_subaccount",
+  "step_id": "s10",
+  "reason": "step 's10' (confirm) is risky and artifact 'open_subaccount' is not approved for unattended execution",
+  "screenshot_path": "/home/claude/repo/evidence/replay/replay_1786971640_9ce6c4/screenshots/1786971641961_escalation_s10.png",
+  "page_text_snippet": "<!DOCTYPE html><html><head>\n<title>Meridian Core -- Servicing Console</title>\n<style>\n  body { font-family: Tahoma, Arial, sans-serif; font-size: 13px; background: #d9d9d9; margin: 0; }\n  table.chrome { width: 100%; border-collapse: collapse; }\n  td.header { background: #003366; color: white; padding: 6px 10px; font-size: 15px; font-weight: bold; }\n  td.subheader { background: #a9c3dd; padding: 3p",
+  "cdp_endpoint": "http://127.0.0.1:47293",
+  "status": "RESOLVED",
+  "created_at": 1786971642.103893,
+  "control_state": "AGENT",
+  "resolution_notes": "Reviewed the pending sub-account creation for member 10042; amount and account type look correct. Approved.",
+  "resolved_at": 1786971649.257364
+}

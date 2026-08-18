@@ -1,0 +1,15 @@
+{
+  "request_id": "esc_973fe49e",
+  "run_id": "replay_1786970355_5954a5",
+  "capability": "open_subaccount",
+  "step_id": "s7",
+  "reason": "restricted_requires_supervisor: Member record is flagged RESTRICTED; supervisor override is required before this capability can proceed.",
+  "screenshot_path": "/home/claude/repo/evidence/replay/replay_1786970355_5954a5/screenshots/1786970364585_escalation_s7.png",
+  "page_text_snippet": "<!DOCTYPE html><html><head>\n<title>Meridian Core -- Servicing Console</title>\n<style>\n  body { font-family: Tahoma, Arial, sans-serif; font-size: 13px; background: #d9d9d9; margin: 0; }\n  table.chrome { width: 100%; border-collapse: collapse; }\n  td.header { background: #003366; color: white; padding: 6px 10px; font-size: 15px; font-weight: bold; }\n  td.subheader { background: #a9c3dd; padding: 3p",
+  "cdp_endpoint": "http://127.0.0.1:50561",
+  "status": "PENDING",
+  "created_at": 1786970364.7690427,
+  "control_state": "HUMAN",
+  "resolution_notes": null,
+  "resolved_at": null
+}

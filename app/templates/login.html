@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Operator Sign-On</h2>
+{% if error %}<div class="error-banner">{{ error }}</div>{% endif %}
+<form method="post" action="{{ url_for('login_post') }}{% if request.args.get('next') %}?next={{ request.args.get('next') }}{% endif %}">
+<table class="form-table">
+  <tr><td><label for="f-username">Operator ID</label></td><td><input type="text" name="username" id="f-username"></td></tr>
+  <tr><td><label for="f-password">Password</label></td><td><input type="password" name="password" id="f-password"></td></tr>
+  <tr><td colspan="2"><input type="submit" value="Sign On"></td></tr>
+</table>
+</form>
+<p style="color:#666;font-size:11px;">Demo credentials: operator1 / demo-pass</p>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Sub-Account Opened</h2>
+<div class="success-banner">The new sub-account has been created successfully.</div>
+<table class="data-table">
+  <tr><th>Member</th><td>{{ member.name }}</td></tr>
+  <tr><th>Account Type</th><td>{{ pending.account_type }}</td></tr>
+  <tr><th>Opening Balance</th><td>${{ "%.2f"|format(pending.deposit) }}</td></tr>
+  <tr><th>Confirmation Number</th><td id="confirmation-number">{{ confirmation_number }}</td></tr>
+</table>
+<p><a href="{{ url_for('member_detail', member_id=member_id) }}">&laquo; Back to Member Record</a></p>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Confirm New Sub-Account &mdash; {{ member.name }}</h2>
+<div class="notice-banner">Review the details below. This action creates a new account record and cannot be undone from this screen.</div>
+<table class="data-table">
+  <tr><th>Account Type</th><td>{{ pending.account_type }}</td></tr>
+  <tr><th>Initial Deposit</th><td>${{ "%.2f"|format(pending.deposit) }}</td></tr>
+</table>
+<form method="post" action="{{ url_for('confirm_subaccount_post', member_id=member_id) }}">
+  <input type="submit" value="Confirm and Open Account">
+</form>
+<p><a href="{{ url_for('new_subaccount', member_id=member_id) }}">&laquo; Back / Edit</a></p>
+{% endblock %}

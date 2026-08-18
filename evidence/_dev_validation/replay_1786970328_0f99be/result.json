@@ -1,0 +1,47 @@
+{
+  "status": "BUSINESS_OUTCOME",
+  "artifact_id": "cap_devsmoke0001",
+  "artifact_version": "0.0.1-dev",
+  "run_id": "replay_1786970328_0f99be",
+  "outputs": {},
+  "business_outcome": {
+    "name": "member_not_found",
+    "message": "No member record exists for the supplied member ID."
+  },
+  "failure": null,
+  "escalation": null,
+  "step_trace_summary": [
+    {
+      "step_id": "s0",
+      "action": "navigate",
+      "status": "ok"
+    },
+    {
+      "step_id": "s1",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s2",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s3",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s4",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s5",
+      "action": "click",
+      "status": "ok"
+    }
+  ],
+  "evidence_dir": "/home/claude/repo/evidence/replay/replay_1786970328_0f99be",
+  "duration_ms": 5323
+}

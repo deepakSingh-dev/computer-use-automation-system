@@ -1,0 +1,2 @@
+{"ts": 1786970279.1729162, "event": "run_start", "artifact_id": "cap_devsmoke0001", "artifact_name": "open_subaccount", "params": {"member_id": "55021", "account_type": "Savings", "deposit_amount": "150.00"}}
+{"ts": 1786970283.5939243, "event": "step_ok", "step_id": "s0", "action": "navigate"}

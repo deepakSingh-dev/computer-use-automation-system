@@ -1,0 +1,76 @@
+{
+  "status": "SUCCESS",
+  "artifact_id": "cap_b82716782356",
+  "artifact_version": "1.0.0",
+  "run_id": "replay_1786971567_0afcbe",
+  "outputs": {
+    "confirmation_number": "SA-DB791114"
+  },
+  "business_outcome": null,
+  "failure": null,
+  "escalation": null,
+  "step_trace_summary": [
+    {
+      "step_id": "s0",
+      "action": "navigate",
+      "status": "ok"
+    },
+    {
+      "step_id": "s1",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s2",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s3",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s4",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s5",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s6",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s7",
+      "action": "select",
+      "status": "ok"
+    },
+    {
+      "step_id": "s8",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s9",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s10",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s11",
+      "action": "extract",
+      "status": "ok"
+    }
+  ],
+  "evidence_dir": "/home/claude/repo/evidence/replay/replay_1786971567_0afcbe",
+  "duration_ms": 2330
+}

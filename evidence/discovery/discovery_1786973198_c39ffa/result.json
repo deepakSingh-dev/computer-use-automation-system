@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "summary": "Successfully signed in as operator1, looked up member 55###, created a new Savings sub-account with $150.00 initial deposit, and extracted confirmation number SA-EBDFD944.",
+  "checkpoint_text": "Sub-Account Opened",
+  "final_url": "http://127.0.0.1:5055/members/55###/new-subaccount/confirm",
+  "n_steps": 11
+}

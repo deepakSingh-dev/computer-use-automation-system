@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Open New Sub-Account &mdash; {{ member.name }}</h2>
+{% if form_error %}<div class="error-banner">{{ form_error }}</div>{% endif %}
+<form method="post" action="{{ url_for('new_subaccount_post', member_id=member_id) }}">
+<table class="form-table">
+  <tr>
+    <td><label for="f-account-type">Account Type</label></td>
+    <td>
+      <select name="account_type" id="f-account-type">
+        <option value="Savings" {% if prefill_type=='Savings' %}selected{% endif %}>Savings</option>
+        <option value="Money Market" {% if prefill_type=='Money Market' %}selected{% endif %}>Money Market</option>
+        <option value="Certificate" {% if prefill_type=='Certificate' %}selected{% endif %}>Certificate</option>
+      </select>
+    </td>
+  </tr>
+  <tr>
+    <td><label for="f-initial-deposit">Initial Deposit ($)</label></td>
+    <td><input type="text" name="initial_deposit" id="f-initial-deposit" value="{{ prefill_deposit or '' }}"></td>
+  </tr>
+  <tr><td colspan="2"><input type="submit" value="Continue"></td></tr>
+</table>
+</form>
+<p><a href="{{ url_for('member_detail', member_id=member_id) }}">&laquo; Back to Member Record</a></p>
+{% endblock %}

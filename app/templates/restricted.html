@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Open New Sub-Account &mdash; {{ member.name }}</h2>
+<div class="error-banner">
+  This member record is flagged RESTRICTED. Opening a new sub-account requires supervisor
+  authorization. Please escalate to a supervisor to proceed.
+</div>
+<form method="post" action="{{ url_for('request_supervisor_override', member_id=member_id) }}">
+  <input type="submit" value="Request Supervisor Override">
+</form>
+<p><a href="{{ url_for('member_detail', member_id=member_id) }}">&laquo; Back to Member Record</a></p>
+{% endblock %}

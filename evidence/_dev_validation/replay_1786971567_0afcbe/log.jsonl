@@ -1,0 +1,13 @@
+{"ts": 1786971567.7400422, "event": "run_start", "artifact_id": "cap_b82716782356", "artifact_name": "open_subaccount", "params": {"member_id": "10042", "account_type": "Money Market", "deposit_amount": "60.00"}}
+{"ts": 1786971568.4710944, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1786971568.6326947, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1786971568.7019408, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1786971568.8259292, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1786971568.9663863, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1786971569.082113, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1786971569.247298, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1786971569.3483934, "event": "step_ok", "step_id": "s7", "action": "select"}
+{"ts": 1786971569.4026504, "event": "step_ok", "step_id": "s8", "action": "type"}
+{"ts": 1786971569.5003343, "event": "step_ok", "step_id": "s9", "action": "click"}
+{"ts": 1786971569.6729724, "event": "step_ok", "step_id": "s10", "action": "click"}
+{"ts": 1786971569.7907743, "event": "extract", "step_id": "s11", "output_name": "confirmation_number"}

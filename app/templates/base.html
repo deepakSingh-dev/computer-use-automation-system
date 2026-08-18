@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meridian Core -- Servicing Console</title>
+<style>
+  body { font-family: Tahoma, Arial, sans-serif; font-size: 13px; background: #d9d9d9; margin: 0; }
+  table.chrome { width: 100%; border-collapse: collapse; }
+  td.header { background: #003366; color: white; padding: 6px 10px; font-size: 15px; font-weight: bold; }
+  td.subheader { background: #a9c3dd; padding: 3px 10px; font-size: 11px; }
+  td.body { background: #ffffff; padding: 16px; vertical-align: top; }
+  table.form-table td { padding: 4px 6px; }
+  table.data-table { border: 1px solid #999; border-collapse: collapse; margin-top: 8px; }
+  table.data-table td, table.data-table th { border: 1px solid #999; padding: 4px 8px; }
+  table.data-table th { background: #eee; }
+  .error-banner { background: #ffe0e0; border: 1px solid #cc0000; color: #660000; padding: 6px; margin-bottom: 10px; }
+  .notice-banner { background: #fff8d9; border: 1px solid #cc9900; color: #664400; padding: 6px; margin-bottom: 10px; }
+  .success-banner { background: #e0ffe0; border: 1px solid #009900; color: #003300; padding: 6px; margin-bottom: 10px; }
+  a { color: #003366; }
+</style>
+</head>
+<body>
+<table class="chrome">
+  <tr><td class="header">MERIDIAN CORE &nbsp;|&nbsp; Servicing Console</td></tr>
+  <tr><td class="subheader">
+    {% if session.get('operator') %}Operator: {{ session['operator'] }} &nbsp;|&nbsp; <a href="{{ url_for('logout') }}">Log off</a>{% else %}Not signed in{% endif %}
+  </td></tr>
+  <tr><td class="body">
+    {% block body %}{% endblock %}
+  </td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{"ts": 1786970319.231297, "event": "run_start", "artifact_id": "cap_devsmoke0001", "artifact_name": "open_subaccount", "params": {"member_id": "55021", "account_type": "Savings", "deposit_amount": "175.50"}}
+{"ts": 1786970319.9369454, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1786970320.089164, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1786970320.1353006, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1786970320.2452095, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1786970320.366067, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1786970320.4740946, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1786970320.579646, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1786970320.6722236, "event": "step_ok", "step_id": "s7", "action": "select"}
+{"ts": 1786970320.712338, "event": "step_ok", "step_id": "s8", "action": "type"}
+{"ts": 1786970320.814549, "event": "step_ok", "step_id": "s9", "action": "click"}
+{"ts": 1786970320.980982, "event": "step_ok", "step_id": "s10", "action": "click"}
+{"ts": 1786970321.0808873, "event": "extract", "step_id": "s11", "output_name": "confirmation_number"}

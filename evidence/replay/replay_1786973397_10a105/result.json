@@ -1,0 +1,71 @@
+{
+  "status": "ESCALATED_RESOLVED",
+  "artifact_id": "cap_e73511345f3e",
+  "artifact_version": "1.0.0",
+  "run_id": "replay_1786973397_10a105",
+  "outputs": {
+    "confirmation_number": "SA-6E96F573"
+  },
+  "business_outcome": null,
+  "failure": null,
+  "escalation": null,
+  "step_trace_summary": [
+    {
+      "step_id": "s0",
+      "action": "navigate",
+      "status": "ok"
+    },
+    {
+      "step_id": "s1",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s2",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s3",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s4",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s5",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s6",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s7",
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step_id": "s8",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s9",
+      "action": "click",
+      "status": "ok"
+    },
+    {
+      "step_id": "s10",
+      "action": "extract",
+      "status": "ok"
+    }
+  ],
+  "evidence_dir": "/Users/dev/Documents/Projects/computer-use-automation-system/evidence/replay/replay_1786973397_10a105",
+  "duration_ms": 32598
+}

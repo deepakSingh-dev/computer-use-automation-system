@@ -1,0 +1,13 @@
+{"ts": 1787016894.099763, "event": "run_start", "artifact_id": "cap_e73511345f3e", "artifact_name": "open_subaccount", "params": {"member_id": "55###", "account_type": "Savings", "deposit_amount": "10.00"}}
+{"ts": 1787016894.988501, "event": "step_ok", "step_id": "s0", "action": "navigate"}
+{"ts": 1787016895.076118, "event": "step_ok", "step_id": "s1", "action": "type"}
+{"ts": 1787016895.1186812, "event": "step_ok", "step_id": "s2", "action": "type"}
+{"ts": 1787016895.1755168, "event": "step_ok", "step_id": "s3", "action": "click"}
+{"ts": 1787016895.199233, "event": "step_ok", "step_id": "s4", "action": "type"}
+{"ts": 1787016895.256893, "event": "step_ok", "step_id": "s5", "action": "click"}
+{"ts": 1787016895.308872, "event": "step_ok", "step_id": "s6", "action": "click"}
+{"ts": 1787016895.332594, "event": "step_ok", "step_id": "s7", "action": "type"}
+{"ts": 1787016895.3899908, "event": "step_ok", "step_id": "s8", "action": "click"}
+{"ts": 1787016903.438612, "event": "step_ok", "step_id": "s9", "action": "click"}
+{"ts": 1787016911.483979, "event": "step_execution_error", "step_id": "s10", "error_type": "Error", "detail": "Locator.inner_text: Error: strict mode violation: locator(\"[data-agent-ref=\\\"__replay_target__\\\"]\") resolved to 2 elements:\n    1) <td class=\"header\" data-agent-ref=\"__replay_target__\">MERIDIAN CORE \u00a0|\u00a0 Servicing Console</td> aka get_by_role(\"cell\", name=\"MERIDIAN CORE \u00a0|\u00a0 Servicing\")\n    2) <input type=\"text\" value=\"10.00\" name=\"initial_deposit\" id=\"f-initial-deposit\" data-agent-ref=\"__replay_target__\"/> aka get_by_role(\"textbox\", name=\"Initial Deposit ($)\")\n\nCall log:\n  - waiting for locator(\"[data-agent-ref=\\\"__replay_target__\\\"]\")\n"}
+{"ts": 1787016911.493533, "event": "business_outcome", "name": "deposit_below_minimum", "message": "The requested initial deposit is below the institution's minimum."}

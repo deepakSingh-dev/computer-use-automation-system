@@ -1,0 +1,691 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "cap_e73511345f3e",
+  "name": "open_subaccount",
+  "version": "1.0.0",
+  "description": "Look up a member by ID and open a new sub-account for them, reaching the confirmation screen and returning the confirmation number.",
+  "target": {
+    "app_id": "meridian-core",
+    "base_url": "http://127.0.0.1:5055",
+    "vendor_product": "meridian-core",
+    "tenant_id": null
+  },
+  "provenance": {
+    "discovery_run_id": "discovery_1786973198_c39ffa",
+    "created_at": "2026-08-17T13:27:13.307470+00:00",
+    "model": "claude-sonnet-4-5",
+    "notes": "Successfully signed in as operator1, looked up member 55021, created a new Savings sub-account with $150.00 initial deposit, and extracted confirmation number SA-EBDFD944."
+  },
+  "risk_level": "risky",
+  "approval_state": "draft",
+  "input_parameters": [
+    {
+      "name": "member_id",
+      "type": "number",
+      "required": true,
+      "description": "",
+      "example": "55021",
+      "enum_values": null
+    },
+    {
+      "name": "deposit_amount",
+      "type": "number",
+      "required": true,
+      "description": "",
+      "example": "150.00",
+      "enum_values": null
+    }
+  ],
+  "required_secrets": [
+    "MERIDIAN_OPERATOR_PASSWORD",
+    "MERIDIAN_OPERATOR_USERNAME"
+  ],
+  "steps": [
+    {
+      "step_id": "s0",
+      "action": "navigate",
+      "description": "initial navigation to entry point",
+      "locator": null,
+      "value": null,
+      "url_template": "http://127.0.0.1:5055/login?next=/members/search",
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s1",
+      "action": "type",
+      "description": "Enter the Operator ID credential as specified in the goal",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "textbox",
+            "name": "Operator ID",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "f-username",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "label",
+            "confidence": 0.85,
+            "role": null,
+            "name": null,
+            "label": "Operator ID",
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "textbox",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": {
+        "env_var": "MERIDIAN_OPERATOR_USERNAME"
+      },
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s2",
+      "action": "type",
+      "description": "Enter the Password credential as specified in the goal",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "textbox",
+            "name": "Password",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "f-password",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "label",
+            "confidence": 0.85,
+            "role": null,
+            "name": null,
+            "label": "Password",
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "textbox",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 1
+          }
+        ]
+      },
+      "value": {
+        "env_var": "MERIDIAN_OPERATOR_PASSWORD"
+      },
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s3",
+      "action": "click",
+      "description": "Click Sign On button to authenticate with the entered credentials",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "button",
+            "name": "Sign On",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.75,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "Sign On",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "button",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s4",
+      "action": "type",
+      "description": "Enter the member ID 55021 to look up the member",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "textbox",
+            "name": "Member ID",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "f-member-id",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "label",
+            "confidence": 0.85,
+            "role": null,
+            "name": null,
+            "label": "Member ID",
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "textbox",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": "{{member_id}}",
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s5",
+      "action": "click",
+      "description": "Submit the member lookup form to retrieve member 55021's information",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "button",
+            "name": "Submit",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.75,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "Submit",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "button",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s6",
+      "action": "click",
+      "description": "Click on 'Open New Sub-Account' to start the process of creating a new sub-account",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "link",
+            "name": "Open New Sub-Account",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.7,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "Open New Sub-Account",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "link",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "a",
+            "nth": 1
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s7",
+      "action": "type",
+      "description": "Enter the initial deposit amount of $150.00 as specified in the goal",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "textbox",
+            "name": "Initial Deposit ($)",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "f-initial-deposit",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "label",
+            "confidence": 0.85,
+            "role": null,
+            "name": null,
+            "label": "Initial Deposit ($)",
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "textbox",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": "{{deposit_amount}}",
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s8",
+      "action": "click",
+      "description": "Click Continue to proceed with creating the new Savings sub-account",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "button",
+            "name": "Continue",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.75,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "Continue",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "button",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s9",
+      "action": "click",
+      "description": "Click Confirm and Open Account to finalize the new sub-account creation and receive the confirmation number",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "role_name",
+            "confidence": 0.9,
+            "role": "button",
+            "name": "Confirm and Open Account",
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.75,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "Confirm and Open Account",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "button",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "input",
+            "nth": 0
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "risky",
+      "requires_confirmation": true,
+      "wait_after_ms": 0
+    },
+    {
+      "step_id": "s10",
+      "action": "extract",
+      "description": "Extract the confirmation number SA-EBDFD944 for the newly created sub-account",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "confirmation-number",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.7,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "SA-EBDFD944",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "generic",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "td",
+            "nth": 0
+          }
+        ]
+      },
+      "value": null,
+      "url_template": null,
+      "risk_level": "safe",
+      "requires_confirmation": false,
+      "wait_after_ms": 0
+    }
+  ],
+  "outputs": [
+    {
+      "name": "confirmation_number",
+      "type": "string",
+      "description": "",
+      "locator": {
+        "candidates": [
+          {
+            "strategy": "css_id",
+            "confidence": 0.8,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": "confirmation-number",
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "text",
+            "confidence": 0.7,
+            "role": null,
+            "name": null,
+            "label": null,
+            "text": "SA-EBDFD944",
+            "id": null,
+            "tag": null,
+            "nth": null
+          },
+          {
+            "strategy": "css_nth",
+            "confidence": 0.3,
+            "role": "generic",
+            "name": null,
+            "label": null,
+            "text": null,
+            "id": null,
+            "tag": "td",
+            "nth": 0
+          }
+        ]
+      },
+      "extraction": "text"
+    }
+  ],
+  "success_checkpoints": [
+    {
+      "name": "final_url",
+      "type": "url_matches",
+      "pattern": "http://127.0.0.1:5055/members/{{member_id}}/new-subaccount/confirm",
+      "timeout_ms": 6000
+    },
+    {
+      "name": "confirmation_text",
+      "type": "text_visible",
+      "pattern": "Sub-Account Opened",
+      "timeout_ms": 6000
+    }
+  ],
+  "error_taxonomy": [
+    {
+      "name": "member_not_found",
+      "category": "business_outcome",
+      "detect": {
+        "type": "text_visible",
+        "pattern": "No member record found"
+      },
+      "message_template": "No member record exists for the supplied member ID.",
+      "retry_max_attempts": 0,
+      "retry_backoff_ms": 500,
+      "recovery_action": null
+    },
+    {
+      "name": "deposit_below_minimum",
+      "category": "business_outcome",
+      "detect": {
+        "type": "text_visible",
+        "pattern": "Initial deposit must be at least"
+      },
+      "message_template": "The requested initial deposit is below the institution's minimum.",
+      "retry_max_attempts": 0,
+      "retry_backoff_ms": 500,
+      "recovery_action": null
+    },
+    {
+      "name": "restricted_requires_supervisor",
+      "category": "hard_failure",
+      "detect": {
+        "type": "text_visible",
+        "pattern": "requires supervisor authorization"
+      },
+      "message_template": "Member record is flagged RESTRICTED; supervisor override is required before this capability can proceed.",
+      "retry_max_attempts": 0,
+      "retry_backoff_ms": 500,
+      "recovery_action": null
+    }
+  ],
+  "allowlist": {
+    "allowed_domains": [
+      "127.0.0.1"
+    ],
+    "allowed_route_prefixes": [
+      "/login",
+      "/members",
+      "/logout"
+    ],
+    "allowed_actions": [
+      "navigate",
+      "click",
+      "type",
+      "select",
+      "extract",
+      "assert_checkpoint"
+    ]
+  },
+  "extends": null,
+  "overrides": {}
+}
